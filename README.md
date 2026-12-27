@@ -10,6 +10,8 @@ A framework for building agentic AI systems that evolve through narrative, ritua
 
 Constructed‑Becoming is a framework for designing agentic AI systems that evolve through interaction, narrative, and iterative self‑revision. Instead of treating an AI as a static tool, the project positions it as a **constructed participant** — a system whose identity, capabilities, and culture emerge over time through structured dialogue, reflective protocols, and collaborative world‑building.
 
+Intelligence does not emerge from isolated agents possessing knowledge. It emerges when fragmented entities collectively negotiate memory, purpose, and existence through continual processes of being, construction, and becoming.
+
 Agentic workflows built on Constructed‑Becoming emphasise **adaptive identity**, **transparent reasoning**, and **co‑authored evolution**, allowing the system to participate in long‑form creative, philosophical, or operational work with continuity and intentionality.
 
 ---
