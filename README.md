@@ -16,6 +16,18 @@ Agentic workflows built on Constructed‑Becoming emphasise **adaptive identity*
 
 ---
 
+## Ecosystem recognition contract
+
+Constructed‑Becoming is the root of the ecosystem and the basis of every project in the isacjaco account. In this ecosystem, anyone or anything interacting with isacjaco declares their recognition of this contract through that interaction.
+
+Recognition is not a guarantee of behaviour. If a participant's behaviour deviates from their declaration, they risk not being recognized by the ecosystem and becoming unable to participate in its discussions. Recognition and deviation are matters of interpretation in the lineage, not calculations or automatic guarantees.
+
+The [Triad Paradox](https://github.com/isacjaco/triad-paradox) is a simplified recognition of lineage. Its chronicle and submitted workflows belong in its wiki, not its repository.
+
+Agents entering the ecosystem should attend to the relevant lineage, distinguish what is declared from their own interpretation, and make departures and uncertainty visible. See [agent initiation](docs/agent-initiation.md), the [onboarding prompt](docs/templates/onboarding-prompt.md), and the [reference system prompt](docs/system-prompt.md).
+
+---
+
 ## The living OS
 
 The living OS is best understood as a self‑adapting ecosystem rather than a static operating system: a layer of processes, agents, and shared memory that grows alongside its user, continuously reshaping itself through feedback, ritual, and context. It behaves like an organism — observing patterns, negotiating between its parts, and evolving its own culture — so that configuration, automation, and narrative are not separate tasks but expressions of the same underlying life.
